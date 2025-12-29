@@ -1,0 +1,10 @@
+curl -X POST http://localhost:8080/auth/token \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "airflow",
+    "password": "airflow"
+  }'
+
+
+curl -X GET http://localhost:8080/api/v2/dags \
+  -H "Authorization: Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwianRpIjoiODgwMWRjNWZkZjhmNDZkM2JmYzYxMDBjMWZmY2JhYmIiLCJpc3MiOltdLCJhdWQiOiJhcGFjaGUtYWlyZmxvdyIsIm5iZiI6MTc2NzAzMTU0NSwiZXhwIjoxNzY3MTE3OTQ1LCJpYXQiOjE3NjcwMzE1NDV9.Y9sJF8dMzeWeodLUqk7TWrYgnvPIAVIEqT4iBJUnceQm_C5Vruy8q3fRwTAtCMJ2z-cAZ_3xuM8HnIFZaMGIZQ"
